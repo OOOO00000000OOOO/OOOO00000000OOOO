@@ -1,0 +1,325 @@
+{
+  "id": "cmwpekb0k0039kv2a5r1snccs",
+  "name": "𖡹𐫰᳀ 🛟𖣓💠𖡼𖥚⌖𖥤🧿☸🕸️𖤞 𞢈𖡗⚪𑁍𒋲𖢨⩩𖥕𓇬 ᯽᪣𖦸 𖦸᪣᯽ 𓇬𖥕⩩𖢨𒋲𑁍⚪𖡗𞢈 𖤞🕸️☸🧿𖥤⌖𖥚𖡼💠𖣓🛟 ᳀𐫰𖡹",
+  "description": "𖡹𐫰᳀ 🛟𖣓💠𖡼𖥚⌖𖥤🧿☸🕸️𖤞 𞢈𖡗⚪𑁍𒋲𖢨⩩𖥕𓇬 ᯽᪣𖦸 𖦸᪣᯽ 𓇬𖥕⩩𖢨𒋲𑁍⚪𖡗𞢈 𖤞🕸️☸🧿𖥤⌖𖥚𖡼💠𖣓🛟 ᳀𐫰𖡹",
+  "slug": "ooo",
+  "flagUrl": "/uploads/flag/1795206396498-4feade19-dc07-4895-8250-2c56d8e60ee9.webp",
+  "visibility": "PUBLIC",
+  "createdAt": "2026-11-20T19:59:21.285Z",
+  "updatedAt": "2026-11-29T16:36:03.160Z",
+  "metadata": {
+    "tts": {
+      "speed": "100%",
+      "voiceId": "Amy"
+    }
+  },
+  "scriptSymbols": [
+    {
+      "symbol": " ",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 0
+    },
+    {
+      "symbol": "𖦸",
+      "ipa": null,
+      "latin": null,
+      "name": "ꖴ",
+      "order": 1
+    },
+    {
+      "symbol": "᪣",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 2
+    },
+    {
+      "symbol": "᯽",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 3
+    },
+    {
+      "symbol": " ",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 4
+    },
+    {
+      "symbol": "𓇬",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 5
+    },
+    {
+      "symbol": "𖥕",
+      "ipa": null,
+      "latin": null,
+      "name": "⚙",
+      "order": 6
+    },
+    {
+      "symbol": "⁜",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 7
+    },
+    {
+      "symbol": "⩩",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 8
+    },
+    {
+      "symbol": "𖡽",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 9
+    },
+    {
+      "symbol": "🞋",
+      "ipa": null,
+      "latin": null,
+      "name": "⦿",
+      "order": 10
+    },
+    {
+      "symbol": "⎈",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 11
+    },
+    {
+      "symbol": "𖢨",
+      "ipa": null,
+      "latin": null,
+      "name": "⬡",
+      "order": 12
+    },
+    {
+      "symbol": "𒋲",
+      "ipa": null,
+      "latin": null,
+      "name": "ꖛ",
+      "order": 13
+    },
+    {
+      "symbol": "🝱",
+      "ipa": null,
+      "latin": null,
+      "name": "⨯",
+      "order": 14
+    },
+    {
+      "symbol": "𑁍",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 15
+    },
+    {
+      "symbol": "⚪",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 16
+    },
+    {
+      "symbol": "𞢈",
+      "ipa": null,
+      "latin": null,
+      "name": "ꖅ",
+      "order": 17
+    },
+    {
+      "symbol": "𖡗",
+      "ipa": null,
+      "latin": null,
+      "name": "▢",
+      "order": 18
+    },
+    {
+      "symbol": "𖤞",
+      "ipa": null,
+      "latin": null,
+      "name": "᛭",
+      "order": 19
+    },
+    {
+      "symbol": "🕸️",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 20
+    },
+    {
+      "symbol": "☸",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 21
+    },
+    {
+      "symbol": "🟨🟩🟦🟩🟨",
+      "ipa": null,
+      "latin": null,
+      "name": "🧿🟪🟥🟧🟨🟩🟦🟩🟨🟧🟥🟪🧿",
+      "order": 22
+    },
+    {
+      "symbol": "𖥤",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 23
+    },
+    {
+      "symbol": "𓊗",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 24
+    },
+    {
+      "symbol": "𖢒",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 25
+    },
+    {
+      "symbol": "⌖",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 26
+    },
+    {
+      "symbol": "⊞",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 27
+    },
+    {
+      "symbol": "ⵘ",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 28
+    },
+    {
+      "symbol": "𖥚",
+      "ipa": null,
+      "latin": null,
+      "name": "፨",
+      "order": 29
+    },
+    {
+      "symbol": "𖡼",
+      "ipa": null,
+      "latin": null,
+      "name": "◌",
+      "order": 30
+    },
+    {
+      "symbol": "💠",
+      "ipa": null,
+      "latin": null,
+      "name": "⟐",
+      "order": 31
+    },
+    {
+      "symbol": "𖣓",
+      "ipa": null,
+      "latin": null,
+      "name": "⛯",
+      "order": 32
+    },
+    {
+      "symbol": "🛟",
+      "ipa": null,
+      "latin": null,
+      "name": "۞",
+      "order": 34
+    },
+    {
+      "symbol": "᳀",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 35
+    },
+    {
+      "symbol": "𐫰",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 36
+    },
+    {
+      "symbol": "𖡹",
+      "ipa": null,
+      "latin": null,
+      "name": null,
+      "order": 37
+    }
+  ],
+  "grammarPages": [],
+  "dictionaryEntries": [
+    {
+      "lemma": "ꔹ",
+      "gloss": "◦୦◦◯◦୦◦",
+      "ipa": null,
+      "partOfSpeech": "ꔹ",
+      "notes": null,
+      "etymology": "Derived from [ꔹ] using suffix {affix}",
+      "tags": null,
+      "relatedWords": [
+        "ꔹ"
+      ],
+      "sourceEntryId": null
+    },
+    {
+      "lemma": "ꔹ",
+      "gloss": "ꔹ",
+      "ipa": null,
+      "partOfSpeech": null,
+      "notes": null,
+      "etymology": null,
+      "tags": null,
+      "relatedWords": null,
+      "sourceEntryId": null
+    },
+    {
+      "lemma": "ꔹ",
+      "gloss": "▫️◽▫️⬜▫️◽▫️",
+      "ipa": null,
+      "partOfSpeech": "ꔹ",
+      "notes": null,
+      "etymology": "Derived from [ꔹ] using suffix {affix}",
+      "tags": null,
+      "relatedWords": [
+        "ꔹ"
+      ],
+      "sourceEntryId": null
+    }
+  ],
+  "parentLanguage": null,
+  "family": null,
+  "paradigms": [],
+  "owner": {
+    "id": "cmwpee9ot002qkv4f6rskzyug",
+    "name": "​  𐫰᳀𖢨᪣𖦸 𖦸᪣𖢨᳀𐫰  ​",
+    "image": "https://avatars.githubusercontent.com/u/186144119?v=4"
+  }
+}
