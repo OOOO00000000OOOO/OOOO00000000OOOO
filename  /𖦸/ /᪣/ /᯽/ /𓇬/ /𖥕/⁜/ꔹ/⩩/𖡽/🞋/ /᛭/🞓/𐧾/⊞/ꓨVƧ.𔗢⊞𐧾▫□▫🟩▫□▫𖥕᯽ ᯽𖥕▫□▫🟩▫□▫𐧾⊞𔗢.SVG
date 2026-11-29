@@ -1,0 +1,641 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3 3" width="729" height="729" style="IMAGE-RENDERING:PIXELATED">
+<title>𔗢⊞𔗢𐧾𔗢⊞𔗢▫□▫🟩▫□▫𔗢⊞𔗢𐧾𔗢⊞𔗢𖥕𔗢⊞𔗢𐧾𔗢⊞𔗢▫□▫🟩▫□▫𔗢⊞𔗢𐧾𔗢⊞𔗢᯽𔗢⊞𔗢𐧾𔗢⊞𔗢▫□▫🟩▫□▫𔗢⊞𔗢𐧾𔗢⊞𔗢𖥕𔗢⊞𔗢𐧾𔗢⊞𔗢▫□▫🟩▫□▫𔗢⊞𔗢𐧾𔗢⊞𔗢 𔗢⊞𔗢𐧾𔗢⊞𔗢▫□▫🟩▫□▫𔗢⊞𔗢𐧾𔗢⊞𔗢𖥕𔗢⊞𔗢𐧾𔗢⊞𔗢▫□▫🟩▫□▫𔗢⊞𔗢𐧾𔗢⊞𔗢᯽𔗢⊞𔗢𐧾𔗢⊞𔗢▫□▫🟩▫□▫𔗢⊞𔗢𐧾𔗢⊞𔗢𖥕𔗢⊞𔗢𐧾𔗢⊞𔗢▫□▫🟩▫□▫𔗢⊞𔗢𐧾𔗢⊞𔗢</title>
+<style>
+*{SHAPE-RENDERING:GEOMETRICPRECISION;--O:#FF0B83;--OO:CALC(0.00666666666/6);--OOO:⠀⠀⠀⠀⠀⠀◦୦◦◯◦୦◦⠀⠀⠀⠀⠀⠀}
+
+.IIIIIII{ANIMATION:VAR(--OOO) CALC(84.406022589954030768899117092091000289089388918088900852079S/3/3/3/3/3/3*3*3) LINEAR INFINITE;ANIMATION-TIMING-FUNCTION:STEPS(27);/*OPACITY:1;FILTER:SATURATE(1)*/}
+.IIIIII{ANIMATION:VAR(--OOO) CALC(84.406022589954030768899117092091000289089388918088900852079S/3/3/3/3/3*3*3) LINEAR INFINITE;ANIMATION-TIMING-FUNCTION:STEPS(81);/*OPACITY:1;FILTER:SATURATE(0)*/}
+.IIIII{ANIMATION:VAR(--OOO) CALC(84.406022589954030768899117092091000289089388918088900852079S/3/3/3/3*3*3) LINEAR INFINITE;ANIMATION-TIMING-FUNCTION:STEPS(243);/*OPACITY:1;FILTER:SATURATE(0)*/}
+.IIII{ANIMATION:VAR(--OOO) CALC(84.406022589954030768899117092091000289089388918088900852079S/3/3/3*3*3) LINEAR INFINITE;ANIMATION-TIMING-FUNCTION:STEPS(729);/*OPACITY:1;FILTER:SATURATE(1)*/}
+.III{ANIMATION:VAR(--OOO) CALC(84.406022589954030768899117092091000289089388918088900852079S/3/3*3*3) LINEAR INFINITE;ANIMATION-TIMING-FUNCTION:STEPS(2187);/*OPACITY:1;FILTER:SATURATE(0)*/}
+.II{ANIMATION:VAR(--OOO) CALC(84.406022589954030768899117092091000289089388918088900852079S/3*3*3) LINEAR INFINITE;ANIMATION-TIMING-FUNCTION:STEPS(6561);/*OPACITY:1;FILTER:SATURATE(0)*/}
+.I{ANIMATION:VAR(--OOO) CALC(84.406022589954030768899117092091000289089388918088900852079S*3*3) LINEAR INFINITE;ANIMATION-TIMING-FUNCTION:STEPS(19683);/*OPACITY:1;FILTER:SATURATE(1)*/}
+
+@KEYFRAMES ⠀⠀⠀⠀⠀⠀◦୦◦◯◦୦◦⠀⠀⠀⠀⠀⠀
+{
+100%                        {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+66.666666666%                        {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+
+
+					66.62094193%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					66.59807956%    {    OPACITY:CALC(1)    }
+					66.57521719%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				66.52949246%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				66.46090535%    {    OPACITY:CALC(1)    }
+				66.39231824%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					66.34659351%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					66.32373114%    {    OPACITY:CALC(1)    }
+					66.30086877%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+			66.25514403%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+			66.04938272%    {    OPACITY:CALC(1)    }
+			65.84362140%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					65.79789666%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					65.77503429%    {    OPACITY:CALC(1)    }
+					65.75217193%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				65.70644719%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				65.63786008%    {    OPACITY:CALC(1)    }
+				65.56927298%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					65.52354824%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					65.50068587%    {    OPACITY:CALC(1)    }
+					65.47782350%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+		65.43209877%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+		64.81481481%    {    OPACITY:CALC(1)    }
+		64.19753086%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					64.15180613%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					64.12894376%    {    OPACITY:CALC(1)    }
+					64.10608139%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				64.06035665%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				63.99176955%    {    OPACITY:CALC(1)    }
+				63.92318244%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					63.87745770%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					63.85459534%    {    OPACITY:CALC(1)    }
+					63.83173297%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+			63.78600823%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+			63.58024691%    {    OPACITY:CALC(1)    }
+			63.37448560%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					63.32876086%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					63.30589849%    {    OPACITY:CALC(1)    }
+					63.28303612%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				63.23731139%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				63.16872428%    {    OPACITY:CALC(1)    }
+				63.10013717%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					63.05441244%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					63.03155007%    {    OPACITY:CALC(1)    }
+					63.00868770%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+	62.96296296%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+	61.11111111%    {    OPACITY:CALC(1)    }
+	59.25925926%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					59.21353452%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					59.19067215%    {    OPACITY:CALC(1)    }
+					59.16780979%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				59.12208505%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				59.05349794%    {    OPACITY:CALC(1)    }
+				58.98491084%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					58.93918610%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					58.91632373%    {    OPACITY:CALC(1)    }
+					58.89346136%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+			58.84773663%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+			58.64197531%    {    OPACITY:CALC(1)    }
+			58.43621399%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					58.39048925%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					58.36762689%    {    OPACITY:CALC(1)    }
+					58.34476452%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				58.29903978%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				58.23045267%    {    OPACITY:CALC(1)    }
+				58.16186557%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					58.11614083%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					58.09327846%    {    OPACITY:CALC(1)    }
+					58.07041610%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+		58.02469136%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+		57.40740741%    {    OPACITY:CALC(1)    }
+		56.79012346%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					56.74439872%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					56.72153635%    {    OPACITY:CALC(1)    }
+					56.69867398%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				56.65294925%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				56.58436214%    {    OPACITY:CALC(1)    }
+				56.51577503%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					56.47005030%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					56.44718793%    {    OPACITY:CALC(1)    }
+					56.42432556%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+			56.37860082%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+			56.17283951%    {    OPACITY:CALC(1)    }
+			55.96707819%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					55.92135345%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					55.89849108%    {    OPACITY:CALC(1)    }
+					55.87562872%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				55.82990398%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				55.76131687%    {    OPACITY:CALC(1)    }
+				55.69272977%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					55.64700503%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					55.62414266%    {    OPACITY:CALC(1)    }
+					55.60128029%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+55.555555555%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+50%                          {    FILTER    :    SATURATE(CALC(6/6))    ;    OPACITY:CALC(1)    }
+44.444444444%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					44.39871971%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					44.37585734%    {    OPACITY:CALC(1)    }
+					44.35299497%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				44.30727023%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				44.23868313%    {    OPACITY:CALC(1)    }
+				44.17009602%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					44.12437128%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					44.10150892%    {    OPACITY:CALC(1)    }
+					44.07864655%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+			44.03292181%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+			43.82716049%    {    OPACITY:CALC(1)    }
+			43.62139918%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					43.57567444%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					43.55281207%    {    OPACITY:CALC(1)    }
+					43.52994970%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				43.48422497%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				43.41563786%    {    OPACITY:CALC(1)    }
+				43.34705075%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					43.30132602%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					43.27846365%    {    OPACITY:CALC(1)    }
+					43.25560128%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+		43.20987654%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+		42.59259259%    {    OPACITY:CALC(1)    }
+		41.97530864%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					41.92958390%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					41.90672154%    {    OPACITY:CALC(1)    }
+					41.88385917%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				41.83813443%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				41.76954733%    {    OPACITY:CALC(1)    }
+				41.70096022%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					41.65523548%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					41.63237311%    {    OPACITY:CALC(1)    }
+					41.60951075%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+			41.56378601%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+			41.35802469%    {    OPACITY:CALC(1)    }
+			41.15226337%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					41.10653864%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					41.08367627%    {    OPACITY:CALC(1)    }
+					41.06081390%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				41.01508916%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				40.94650206%    {    OPACITY:CALC(1)    }
+				40.87791495%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					40.83219022%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					40.80932785%    {    OPACITY:CALC(1)    }
+					40.78646548%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+	40.740740740%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+	38.888888888%    {    OPACITY:CALC(1)    }
+	37.037037037%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					36.99131230%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					36.96844993%    {    OPACITY:CALC(1)    }
+					36.94558756%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				36.89986283%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				36.83127572%    {    OPACITY:CALC(1)    }
+				36.76268861%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					36.71696388%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					36.69410151%    {    OPACITY:CALC(1)    }
+					36.67123914%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+			36.62551440%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+			36.41975309%    {    OPACITY:CALC(1)    }
+			36.21399177%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					36.16826703%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					36.14540466%    {    OPACITY:CALC(1)    }
+					36.12254230%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				36.07681756%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				36.00823045%    {    OPACITY:CALC(1)    }
+				35.93964335%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					35.89391861%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					35.87105624%    {    OPACITY:CALC(1)    }
+					35.84819387%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+		35.80246914%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+		35.18518519%    {    OPACITY:CALC(1)    }
+		34.56790123%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					34.52217650%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					34.49931413%    {    OPACITY:CALC(1)    }
+					34.47645176%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				34.43072702%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				34.36213992%    {    OPACITY:CALC(1)    }
+				34.29355281%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					34.24782808%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					34.22496571%    {    OPACITY:CALC(1)    }
+					34.20210334%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+			34.15637860%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+			33.95061728%    {    OPACITY:CALC(1)    }
+			33.74485597%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					33.69913123%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					33.67626886%    {    OPACITY:CALC(1)    }
+					33.65340649%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				33.60768176%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				33.53909465%    {    OPACITY:CALC(1)    }
+				33.47050754%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					33.42478281%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					33.40192044%    {    OPACITY:CALC(1)    }
+					33.37905807%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+
+
+33.333333333%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+0%                            {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+}
+
+@KEYFRAMES ◦୦◦◯◦୦◦
+{
+100%                        {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+
+
+					99.86282579%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					99.79423868%    {    OPACITY:CALC(1)    }
+					99.72565158%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				99.58847737%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				99.38271605%    {    OPACITY:CALC(1)    }
+				99.17695473%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					99.03978052%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					98.97119342%    {    OPACITY:CALC(1)    }
+					98.90260631%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+			98.76543210%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+			98.14814815%    {    OPACITY:CALC(1)    }
+			97.53086420%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					97.39368999%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					97.32510288%    {    OPACITY:CALC(1)    }
+					97.25651578%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				97.11934156%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				96.91358025%    {    OPACITY:CALC(1)    }
+				96.70781893%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					96.57064472%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					96.50205761%    {    OPACITY:CALC(1)    }
+					96.43347051%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+		96.29629630%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+		94.44444444%    {    OPACITY:CALC(1)    }
+		92.59259259%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					92.45541838%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					92.38683128%    {    OPACITY:CALC(1)    }
+					92.31824417%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				92.18106996%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				91.97530864%    {    OPACITY:CALC(1)    }
+				91.76954733%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					91.63237311%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					91.56378601%    {    OPACITY:CALC(1)    }
+					91.49519890%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+			91.35802469%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+			90.74074074%    {    OPACITY:CALC(1)    }
+			90.12345679%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					89.98628258%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					89.91769547%    {    OPACITY:CALC(1)    }
+					89.84910837%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				89.71193416%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				89.50617284%    {    OPACITY:CALC(1)    }
+				89.30041152%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					89.16323731%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					89.09465021%    {    OPACITY:CALC(1)    }
+					89.02606310%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+	88.88888889%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+	83.33333333%    {    OPACITY:CALC(1)    }
+	77.77777778%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					77.64060357%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					77.57201646%    {    OPACITY:CALC(1)    }
+					77.50342936%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				77.36625514%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				77.16049383%    {    OPACITY:CALC(1)    }
+				76.95473251%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					76.81755830%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					76.74897119%    {    OPACITY:CALC(1)    }
+					76.68038409%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+			76.54320988%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+			75.92592593%    {    OPACITY:CALC(1)    }
+			75.30864198%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					75.17146776%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					75.10288066%    {    OPACITY:CALC(1)    }
+					75.03429355%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				74.89711934%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				74.69135802%    {    OPACITY:CALC(1)    }
+				74.48559671%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					74.34842250%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					74.27983539%    {    OPACITY:CALC(1)    }
+					74.21124829%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+		74.07407407%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+		72.22222222%    {    OPACITY:CALC(1)    }
+		70.37037037%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					70.23319616%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					70.16460905%    {    OPACITY:CALC(1)    }
+					70.09602195%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				69.95884774%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				69.75308642%    {    OPACITY:CALC(1)    }
+				69.54732510%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					69.41015089%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					69.34156379%    {    OPACITY:CALC(1)    }
+					69.27297668%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+			69.13580247%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+			68.51851852%    {    OPACITY:CALC(1)    }
+			67.90123457%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					67.76406036%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					67.69547325%    {    OPACITY:CALC(1)    }
+					67.62688615%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				67.48971193%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				67.28395062%    {    OPACITY:CALC(1)    }
+				67.07818930%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					66.94101509%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					66.87242798%    {    OPACITY:CALC(1)    }
+					66.80384088%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+66.66666667%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+50%                          {    FILTER    :    SATURATE(CALC(6/6))    ;    OPACITY:CALC(1)    }
+33.33333333%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					33.19615912%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					33.12757202%    {    OPACITY:CALC(1)    }
+					33.05898491%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				32.92181070%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				32.71604938%    {    OPACITY:CALC(1)    }
+				32.51028807%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					32.37311385%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					32.30452675%    {    OPACITY:CALC(1)    }
+					32.23593964%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+			32.09876543%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+			31.48148148%    {    OPACITY:CALC(1)    }
+			30.86419753%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					30.72702332%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					30.65843621%    {    OPACITY:CALC(1)    }
+					30.58984911%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				30.45267490%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				30.24691358%    {    OPACITY:CALC(1)    }
+				30.04115226%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					29.90397805%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					29.83539095%    {    OPACITY:CALC(1)    }
+					29.76680384%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+		29.62962963%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+		27.77777778%    {    OPACITY:CALC(1)    }
+		25.92592593%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					25.78875171%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					25.72016461%    {    OPACITY:CALC(1)    }
+					25.65157750%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				25.51440329%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				25.30864198%    {    OPACITY:CALC(1)    }
+				25.10288066%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					24.96570645%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					24.89711934%    {    OPACITY:CALC(1)    }
+					24.82853224%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+			24.69135802%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+			24.07407407%    {    OPACITY:CALC(1)    }
+			23.45679012%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					23.31961591%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					23.25102881%    {    OPACITY:CALC(1)    }
+					23.18244170%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				23.04526749%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				22.83950617%    {    OPACITY:CALC(1)    }
+				22.63374486%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					22.49657064%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					22.42798354%    {    OPACITY:CALC(1)    }
+					22.35939643%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+	22.22222222%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+	16.66666667%    {    OPACITY:CALC(1)    }
+	11.11111111%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					10.97393690%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					10.90534979%    {    OPACITY:CALC(1)    }
+					10.83676269%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				10.69958848%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				10.49382716%    {    OPACITY:CALC(1)    }
+				10.28806584%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					10.15089163%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					10.08230453%    {    OPACITY:CALC(1)    }
+					10.01371742%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+			9.87654321%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+			9.25925926%    {    OPACITY:CALC(1)    }
+			8.64197531%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					8.50480110%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					8.43621399%    {    OPACITY:CALC(1)    }
+					8.36762689%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				8.23045267%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				8.02469136%    {    OPACITY:CALC(1)    }
+				7.81893004%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					7.68175583%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					7.61316872%    {    OPACITY:CALC(1)    }
+					7.54458162%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+		7.40740741%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+		5.55555556%    {    OPACITY:CALC(1)    }
+		3.70370370%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					3.56652949%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					3.49794239%    {    OPACITY:CALC(1)    }
+					3.42935528%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				3.29218107%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				3.08641975%    {    OPACITY:CALC(1)    }
+				2.88065844%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					2.74348423%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					2.67489712%    {    OPACITY:CALC(1)    }
+					2.60631001%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+			2.46913580%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+			1.85185185%    {    OPACITY:CALC(1)    }
+			1.23456790%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					1.09739369%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					1.02880658%    {    OPACITY:CALC(1)    }
+					0.96021948%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+				0.82304527%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+				0.61728395%    {    OPACITY:CALC(1)    }
+				0.41152263%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+					0.27434842%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+					0.20576132%    {    OPACITY:CALC(1)    }
+					0.13717421%    {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+
+
+
+0%                            {    FILTER    :    SATURATE(CALC(0/6))    ;    OPACITY:VAR(--OO)    }
+}
+
+
+
+@KEYFRAMES 𐧾𐧾𐧾
+{
+0%		{	FILTER	:	HUE-ROTATE(540DEG) 	SATURATE(0)	;	OPACITY:0	}
+/*11.111111111%	{	FILTER	:	HUE-ROTATE(500DEG) 	SATURATE(0)	;	OPACITY:0	}*/
+16.67%		{	FILTER	:	HUE-ROTATE(480DEG) 	SATURATE(0)	;	OPACITY:0	}
+/*22.222222222%	{	FILTER	:	HUE-ROTATE(460DEG) 	SATURATE(0)	;	OPACITY:0	}*/
+33.33%		{	FILTER	:	HUE-ROTATE(420DEG) 	SATURATE(0)	;	OPACITY:0	}
+/*44.444444444%	{	FILTER	:	HUE-ROTATE(380DEG) 	SATURATE(0)	;	OPACITY:0	}*/
+50%		{	FILTER	:	HUE-ROTATE(360DEG)	SATURATE(1)	;	OPACITY:1	}
+/*55.555555555%	{	FILTER	:	HUE-ROTATE(340DEG) 	SATURATE(0)	;	OPACITY:0	}*/
+66.67%		{	FILTER	:	HUE-ROTATE(300DEG) 	SATURATE(0)	;	OPACITY:0	}
+/*77.777777777%	{	FILTER	:	HUE-ROTATE(260DEG) 	SATURATE(0)	;	OPACITY:0	}*/
+83.33%		{	FILTER	:	HUE-ROTATE(240DEG) 	SATURATE(0)	;	OPACITY:0	}
+/*88.888888888%	{	FILTER	:	HUE-ROTATE(220DEG) 	SATURATE(0)	;	OPACITY:0	}*/
+100%		{	FILTER	:	HUE-ROTATE(180DEG) 	SATURATE(0)	;	OPACITY:0	}
+}
+@KEYFRAMES 𐧾
+{
+0%		{	FILTER	:	HUE-ROTATE(540DEG) 	SATURATE(0)	;	OPACITY:0	}
+/*11.111111111%	{	FILTER	:	HUE-ROTATE(500DEG) 	SATURATE(0)	;	OPACITY:0	}*/
+16.67%		{	FILTER	:	HUE-ROTATE(480DEG) 	SATURATE(0)	;	OPACITY:0	}
+/*22.222222222%	{	FILTER	:	HUE-ROTATE(460DEG) 	SATURATE(0)	;	OPACITY:0	}*/
+33.33%		{	FILTER	:	HUE-ROTATE(420DEG) 	SATURATE(0)	;	OPACITY:0	}
+/*44.444444444%	{	FILTER	:	HUE-ROTATE(380DEG) 	SATURATE(0)	;	OPACITY:0	}*/
+50%		{	FILTER	:	HUE-ROTATE(360DEG)	SATURATE(0)	;	OPACITY:1	}
+/*55.555555555%	{	FILTER	:	HUE-ROTATE(340DEG) 	SATURATE(0)	;	OPACITY:0	}*/
+66.67%		{	FILTER	:	HUE-ROTATE(300DEG) 	SATURATE(0)	;	OPACITY:0	}
+/*77.777777777%	{	FILTER	:	HUE-ROTATE(260DEG) 	SATURATE(0)	;	OPACITY:0	}*/
+83.33%		{	FILTER	:	HUE-ROTATE(240DEG) 	SATURATE(0)	;	OPACITY:0	}
+/*88.888888888%	{	FILTER	:	HUE-ROTATE(220DEG) 	SATURATE(0)	;	OPACITY:0	}*/
+100%		{	FILTER	:	HUE-ROTATE(180DEG) 	SATURATE(0)	;	OPACITY:0	}
+}
+
+</style>
+
+<defs>
+
+<pattern id="IIIIIII" patternUnits="userSpaceOnUse" width=".00411522633744855967078189300412" height=".00411522633744855967078189300412"><rect x=".00137174211248285322359396433471" y=".00137174211248285322359396433471" width=".00137174211248285322359396433471" height=".00137174211248285322359396433471" fill="VAR(--O)"/></pattern>
+<pattern id="IIIIII" patternUnits="userSpaceOnUse" width=".01234567901234567901234567901234" height=".01234567901234567901234567901234"><rect x=".00411522633744855967078189300412" y=".00411522633744855967078189300412" width=".00411522633744855967078189300412" height=".00411522633744855967078189300412" fill="VAR(--O)"/></pattern>
+<pattern id="IIIII" patternUnits="userSpaceOnUse" width=".03703703703703703703703703703704" height=".03703703703703703703703703703704"><rect x=".01234567901234567901234567901234" y=".01234567901234567901234567901234" width=".01234567901234567901234567901235" height=".01234567901234567901234567901234" fill="VAR(--O)"/></pattern>
+<pattern id="IIII" patternUnits="userSpaceOnUse" width=".11111111111111111111111111111111" height=".11111111111111111111111111111111"><rect x="0.03703703703703703703703703703704" y="0.03703703703703703703703703703704" width="0.03703703703703703703703703703704" height="0.03703703703703703703703703703704" fill="VAR(--O)"/></pattern>
+<pattern id="III" patternUnits="userSpaceOnUse" width=".33333333333333333333333333333333" height=".33333333333333333333333333333333"><rect x=".11111111111111111111111111111111" y=".11111111111111111111111111111111" width="0.11111111111111111111111111111111" height="0.11111111111111111111111111111111" fill="VAR(--O)"/></pattern>
+<pattern id="II" patternUnits="userSpaceOnUse" width="1" height="1"><rect x=".33333333333333333333333333333333" y=".33333333333333333333333333333333" width=".33333333333333333333333333333333" height=".33333333333333333333333333333333" fill="VAR(--O)"/></pattern>
+<pattern id="I" patternUnits="userSpaceOnUse" width="3" height="3"><rect x="1" y="1" width="1" height="1" fill="VAR(--O)"/></pattern>
+
+<pattern id="OIIIO" patternUnits="userSpaceOnUse" width="3" height="3">
+<rect x=".5" y=".5" width="1" height="1" stroke="#FFFFFF" fill="none" stroke-width=".11111111111111111111111111111111"/>
+<rect x="1.5" y=".5" width="1" height="1" stroke="#FFFFFF" fill="none" stroke-width=".11111111111111111111111111111111"/>
+<rect x="1.5" y="1.5" width="1" height="1" stroke="#FFFFFF" fill="none" stroke-width=".11111111111111111111111111111111"/>
+<rect x=".5" y="1.5" width="1" height="1" stroke="#FFFFFF" fill="none" stroke-width=".11111111111111111111111111111111"/>
+</pattern>
+
+<pattern id="OIIIIO" patternUnits="userSpaceOnUse" width="1" height="1">
+<rect x=".16666666666666666666666666666666" y=".16666666666666666666666666666666" width=".33333333333333333333333333333333" height=".33333333333333333333333333333333" stroke="#FFFFFF" fill="none"  stroke-width=".03703703703703703703703703703704"/>
+<rect x=".5" y=".16666666666666666666666666666666" width=".33333333333333333333333333333333" height=".33333333333333333333333333333333" stroke="#FFFFFF" fill="none"  stroke-width=".03703703703703703703703703703704"/>
+<rect x=".5" y=".5" width=".33333333333333333333333333333333" height=".33333333333333333333333333333333" fill="none"  stroke="#FFFFFF" stroke-width=".03703703703703703703703703703704"/>
+<rect x=".16666666666666666666666666666666" y=".5" width=".33333333333333333333333333333333" height=".33333333333333333333333333333333" stroke="#FFFFFF" fill="none" stroke-width=".03703703703703703703703703703704"/>
+</pattern>
+
+<pattern id="OIIIIIO" patternUnits="userSpaceOnUse" width=".33333333333333333333333333333333" height=".33333333333333333333333333333333">
+<rect x=".05555555555555555555555555555555" y=".05555555555555555555555555555555" width=".11111111111111111111111111111111" height=".11111111111111111111111111111111" stroke="#FFFFFF" fill="none" stroke-width=".01234567901234567901234567901235"/>
+<rect x=".16666666666666666666666666666666" y=".05555555555555555555555555555555" width=".11111111111111111111111111111111" height=".11111111111111111111111111111111" stroke="#FFFFFF" fill="none" stroke-width=".01234567901234567901234567901235"/>
+<rect x=".16666666666666666666666666666666" y=".16666666666666666666666666666666" width=".11111111111111111111111111111111" height=".11111111111111111111111111111111" stroke="#FFFFFF" fill="none" stroke-width=".01234567901234567901234567901235"/>
+<rect x=".05555555555555555555555555555555" y=".16666666666666666666666666666666" width=".11111111111111111111111111111111" height=".11111111111111111111111111111111" stroke="#FFFFFF" fill="none" stroke-width=".01234567901234567901234567901235"/>
+</pattern>
+
+<pattern id="OIIIIIIO" patternUnits="userSpaceOnUse" width=".01234567901234567901234567901234" height=".01234567901234567901234567901234"><rect x=".00411522633744855967078189300412" y=".00411522633744855967078189300412" width=".00411522633744855967078189300412" height=".00411522633744855967078189300412" fill="#FFFFFF"/></pattern>
+
+<mask id="OMMO">
+<rect width="3" height="3" fill="url(#OIIIIIIO)"/>
+</mask>
+
+<mask id="OMO">
+<rect width="3" height="3" fill="url(#OIIIIIO)"/>
+
+<rect width="3" height="3" fill="url(#OIIIIO)"/>
+
+<rect width="3" height="3" fill="url(#OIIIO)"/>
+
+</mask>
+
+
+</defs>
+<g mask="url(#OMMO)">
+<g mask="url(#OMO)">
+
+<rect class="IIIIIII" x="0" y="0" width="3" height="3" fill="url(#!IIIIIII!)" style="mix-blend-mode:difference"/>
+<rect class="IIIIII"  x="0" y="0" width="3" height="3" fill="url(#!IIIIII!)"  style="mix-blend-mode:difference"/>
+<rect class="IIIII"   x="0" y="0" width="3" height="3" fill="url(#IIIII)"   style="mix-blend-mode:difference"/>
+<rect class="IIII"    x="0" y="0" width="3" height="3" fill="url(#IIII)"    style="mix-blend-mode:difference"/>
+<rect class="III"     x="0" y="0" width="3" height="3" fill="url(#III)"     style="mix-blend-mode:difference"/>
+<rect class="II"      x="0" y="0" width="3" height="3" fill="url(#II)"      style="mix-blend-mode:difference"/>
+<rect class="I"       x="0" y="0" width="3" height="3" fill="url(#I)"       style="mix-blend-mode:difference"/>
+<rect x="0" y="0" width="3" height="3" fill="#FFFFFF" style="mix-blend-mode:difference"/>
+</g>
+</g>
+
+</svg>
